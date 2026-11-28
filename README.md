@@ -24,3 +24,10 @@ Detail views show a peer 25th–75th percentile value range using linearly inter
 Farm plans are category templates with explicit capital, transaction counts, weekly cadence and cost arithmetic. Six consecutive day spans cover the stated 30, 45 or 60 total days, and step costs add to the total estimate. They assume supported products and eligibility, which must be checked in the actual app. A snapshot record does not establish a launch, points program or product availability.
 
 `vendor/makefun-board.ts` is the kit's unchanged dossier builder. Screenshots were captured from this dashboard. MIT licensed.
+
+
+## Get it as an agent skill
+
+The same model is available as a ready-to-use agent skill on Agensi: **Tokenless Protocol Radar — Implied Value**. It ships the full source, a fetch script that builds a fresh snapshot from DefiLlama's public API (no API key), the static dashboard and a pre-generated sample board.
+
+https://www.agensi.io/skills/tokenless-protocol-radar-implied-value
